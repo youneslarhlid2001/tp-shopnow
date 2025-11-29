@@ -1,0 +1,3 @@
+# Dossier pour les événements produits bruts
+# Les fichiers JSON seront stockés ici par le processus d'ingestion Kafka -> HDFS
+

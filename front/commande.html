@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow+ - Commande validée</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ShopNow+</h1>
+        <nav>
+            <a href="home.html">Accueil</a>
+            <a href="index.html">Catalogue</a>
+            <a href="panier.html">Panier <span id="cart-count">0</span></a>
+            <a href="dashboard.html">Analyses</a>
+            <a href="about.html">À propos</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Commande Validée</h2>
+        <div id="order-confirmation">
+            <!-- Les détails de la commande seront chargés dynamiquement -->
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="index.html" style="display: inline-block; padding: 1rem 2.5rem; background: var(--primary); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; font-size: 0.875rem; transition: var(--transition);" onmouseover="this.style.background='var(--primary-light)'; this.style.transform='translateY(-2px)'" onmouseout="this.style.background='var(--primary)'; this.style.transform='translateY(0)'">Retour au catalogue</a>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        // Charger les détails de la commande depuis l'URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const orderId = urlParams.get('id');
+        if (orderId) {
+            loadOrderDetails(orderId);
+        }
+    </script>
+</body>
+</html>
+

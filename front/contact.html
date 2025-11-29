@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow+ - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ShopNow+</h1>
+        <nav>
+            <a href="home.html">Accueil</a>
+            <a href="index.html">Catalogue</a>
+            <a href="panier.html">Panier <span id="cart-count">0</span></a>
+            <a href="dashboard.html">Analyses</a>
+            <a href="about.html">À propos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h2>Contactez-nous</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <div class="contact-item">
+                        <strong>Email</strong>
+                        <p>contact@shopnowplus.fr</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Téléphone</strong>
+                        <p>+33 1 23 45 67 89</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Adresse</strong>
+                        <p>123 Rue de la Technologie<br>75001 Paris, France</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Horaires</strong>
+                        <p>Lundi - Vendredi : 9h - 18h<br>Samedi : 10h - 16h</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <h3>Envoyez-nous un message</h3>
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 ShopNow+. Tous droits réservés.</p>
+        <div class="footer-links">
+            <a href="about.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="dashboard.html">Analyses</a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
+

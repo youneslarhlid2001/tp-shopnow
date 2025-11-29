@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Kafka events (générés dynamiquement)
+kafka/events/*.json
+kafka/events/*.jsonl
+
+# HDFS data (générés par Spark)
+hdfs/brut/**/*.json
+hdfs/transforme/**/*.parquet
+hdfs/historique/**/*.parquet
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
